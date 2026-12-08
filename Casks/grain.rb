@@ -1,5 +1,5 @@
 cask "grain" do
-  arch arm: "arm64", intel: "x86_64"
+  arch arm: "arm64", intel: "x64"
 
   version "0.7.3"
   sha256 arm:   "7f5c7a2f3d71988efb843abb20d189ac1d6ba4ae4b5635d58e21dda0ebbc1cb0",
